@@ -32,7 +32,7 @@ Pacote `finops` com `importador`, `atribuicao`, `anomalias`, `projecao`, `relato
 
 ## Estrutura
 
-```
+```text
 finops-dashboard/
 ├── src/finops/      # importador · atribuicao · anomalias · projecao · relatorio · cli
 ├── dados/
@@ -67,7 +67,7 @@ PYTHONPATH=src python -m pytest tests/   # 59 passed
 
 ## Limitações
 
-- Faturas fictícias/exemplos — sem integração com AWS CUR, Azure EA ou GCP BQ.
+- Faturas fictícias/exemplos, sem integração com AWS CUR, Azure EA ou GCP BQ.
 - Projeção linear simples.
 
 ## Processo de desenvolvimento
@@ -76,4 +76,4 @@ Projeto individual de Kelvin Oliveira, construído com agentes de IA orquestrado
 
 ## Licença e autor
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)

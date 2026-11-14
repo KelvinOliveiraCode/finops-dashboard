@@ -32,7 +32,7 @@ A `finops` package with `importador`, `atribuicao`, `anomalias`, `projecao`, `re
 
 ## Repository layout
 
-```
+```text
 finops-dashboard/
 ├── src/finops/      # importador · atribuicao · anomalias · projecao · relatorio · cli
 ├── dados/ · docs/ · exemplos/
@@ -65,7 +65,7 @@ PYTHONPATH=src python -m pytest tests/   # 59 passed
 
 ## Known limitations
 
-- Fictitious/example invoices — no AWS CUR, Azure EA or GCP BQ integration.
+- Fictitious/example invoices, no AWS CUR, Azure EA or GCP BQ integration.
 - Simple linear forecast.
 
 ## Development process
@@ -74,4 +74,4 @@ An individual project by Kelvin Oliveira, built with orchestrated AI agents and 
 
 ## License and author
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
